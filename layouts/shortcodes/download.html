@@ -1,0 +1,3 @@
+{{- $href := .Get "href" -}}
+{{- $label := .Get "label" | default "DOWNLOAD" -}}
+<a href="{{ $href | safeURL }}" download><strong>{{ $label }}</strong></a>

@@ -14,9 +14,9 @@ title: "Neural Networks as Dynamical Systems: Approximation, Stability, and Stru
 
 #### Notebooks:
 
-- Neural ODEs and expressivity: [**DOWNLOAD NOTEBOOK**](01_Neural_ODEs.ipynb)
-- Geometric numerical integration: [**DOWNLOAD NOTEBOOK**](02_Geometric_Integration.ipynb)
-- Learning Hamiltonian dynamics: [**DOWNLOAD NOTEBOOK**](03_Learning_Hamiltonian_Dynamics.ipynb)
+- Neural ODEs and expressivity: {{< download href="01_Neural_ODEs.ipynb" label="DOWNLOAD NOTEBOOK" >}}
+- Geometric numerical integration: {{< download href="02_Geometric_Integration.ipynb" label="DOWNLOAD NOTEBOOK" >}}
+- Learning Hamiltonian dynamics: {{< download href="03_Learning_Hamiltonian_Dynamics.ipynb" label="DOWNLOAD NOTEBOOK" >}}
 
 #### Additional material:
 
