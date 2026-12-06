@@ -5,6 +5,11 @@ permalink: teaching/
 author_profile: true
 ---
 
+### "Neural Networks as Dynamical Systems: Approximation, Stability, and Structure"
+**University of Verona, December 2026**.
+
+Lecture notes and code: [**LINK**](/notesunivr2026)
+
 ### Non-examinable course on "Scientific Machine Learning"
 **MPhil in Data Intensive Science, Cambridge, May 2026**.
 
