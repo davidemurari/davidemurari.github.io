@@ -9,8 +9,8 @@ title: "Neural Networks as Dynamical Systems: Approximation, Stability, and Stru
 #### Lecture notes:
 
 - Lecture 1 — "Architectures, Learning and Stable Dynamics": [**LECTURE NOTES**](Lecture%201.pdf)
-- Lecture 2 — "Approximation Theory for Neural Networks and Neural ODEs": [**LECTURE NOTES**](Lecture%202.pdf)
-- Lecture 3 — "Stable Inverse Problems and Symplectic Learning": [**LECTURE NOTES**](Lecture%203.pdf)
+- Lecture 2 — "Stable Inverse Problems and Symplectic Learning": [**LECTURE NOTES**](Lecture%202.pdf)
+- Lecture 3 — "Approximation Theory for Neural Networks and Neural ODEs": [**LECTURE NOTES**](Lecture%203.pdf)
 
 #### Notebooks:
 
